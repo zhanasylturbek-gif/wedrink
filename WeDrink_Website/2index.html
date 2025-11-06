@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Chewy&display=swap');
+
+body {
+  background-color: #fff3d7;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+header {
+  padding: 20px 0;
+}
+
+.logo{
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: flex;
+  align-items: center;
+ }
+
+    
+
+.logo img {
+        
+  width: 350px;
+}
+
+h1 {
+  font-family: 'Playfair Display', serif;
+  color: #333;
+  font-size: 80px;
+  margin: 0.5em 0;
+}
+
+.category {
+  margin: 40px 0;
+}
+
+.category h2 {
+  font-family: 'Chewy', cursive;
+  font-size: 100px;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  justify-content: center;
+  padding: 0 20px;
+}
+
+.card {
+  background: #fff;
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card img {
+  width: 100%;
+  border-radius: 15px;
+}
+
+.card h3 {
+  font-family: 'Chewy', cursive;
+  margin: 10px 0;
+  color: #333;
+  
+}
+
+.card p {
+  color: #555;
+  font-size: 0.9em;
+  margin-bottom: 10px;
+}
+
+.price-row {
+      background-color: #A9D5D1;
+      border-radius: 50px;
+      margin-top: 15px;
+      padding: 10px 15px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .price {
+      font-weight: bold;
+      font-size: 16px;
+      color: #000;
+    }
+
+    .plus-btn {
+      background-color: white;
+      border: none;
+      font-size: 22px;
+      font-weight: bold;
+      cursor: pointer;
+      border-radius: 50%;
+      width: 35px;
+      height: 35px;
+      line-height: 30px;
+      transition: 0.2s;
+    }
+
+    .plus-btn:hover {
+      background-color:  #FDF3D0;
+      transform: scale(1.1);
+    }
+
+/* 📱 Адаптив для телефона */
+@media (max-width: 600px) {
+  .cards {
+    grid-template-columns: 1fr;
+  }
+
+  .card {
+    padding: 15px;
+  }
+
+  .category h2 {
+    font-size: 1.5em;
+  }
+}
+
+    </style>
+</head>
+<body>
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WeDrink Menu</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <img src="logo2.png" alt="WeDrink logo">
+    </div>
+    <h1>MENU</h1>
+  </header>
+
+  <section class="category">
+    <h2>Bubble tea</h2>
+    <div class="cards">
+      <div class="card">
+        <img src="11.png" alt="Jelly Sunday" />
+        <h3>Jelly Sunday</h3>
+        <p>Fresh raspberries, orange, mango ice cream.</p>
+        <div class="price-row">
+          <span class="price">450₸</span>
+           <button class="plus-btn"><a href="http://127.0.0.1:5500/index.html">+</a></button>
+        </div>
+      </div>
+      <div class="card">
+        <img src="12.png" alt="Grape lemon tea" />
+        <h3>Grape lemon tea</h3>
+        <p>Refreshing grape and lemon flavor with ice.</p>
+        <div class="price-row">
+            <span class="price">700₸</span>
+            <button class="plus-btn"><a href="http://127.0.0.1:5500/index.html">+</a></button>
+        </div>
+      </div>
+      <div class="card">
+        <img src="13.png" alt="Fresh raspberries" />
+        <h3>Fresh raspberries</h3>
+        <p>Sweet and tangy raspberry bubble tea.</p>
+        <div class="price-row">
+            <span class="price">700₸</span>
+             <button class="plus-btn"><a href="http://127.0.0.1:5500/index.html">+</a></button>
+        </div>
+      </div>
+      <div class="card">
+        <img src="14.png" alt="Mango ice cream" />
+        <h3>Mango ice cream</h3>
+        <p>Soft mango flavor with creamy ice cream.</p>
+        <div class="price-row">
+            <span class="price">700₸</span>
+             <button class="plus-btn"><a href="http://127.0.0.1:5500/index.html">+</a></button>
+        </div>
+      </div>
+
+
+      <div class="card">
+        <img src="15.png" alt="Jelly Sunday" />
+        <h3>Jelly Sunday</h3>
+        <p>Fresh raspberries, orange, mango ice cream.</p>
+        <div class="price-row">
+            <span class="price">700₸</span>
+             <button class="plus-btn"><a href="http://127.0.0.1:5500/index.html">+</a></button>
+        </div>
+      </div>
+      <div class="card">
+        <img src="16.png" alt="Grape lemon tea" />
+        <h3>Grape lemon tea</h3>
+        <p>Refreshing grape and lemon flavor with ice.</p>
+        <div class="price-row">
+            <span class="price">700₸</span>
+             <button class="plus-btn"><a href="http://127.0.0.1:5500/index.html">+</a></button>
+        </div>
+      </div>
+      <div class="card">
+        <img src="17.png" alt="Fresh raspberries" />
+        <h3>Fresh raspberries</h3>
+        <p>Sweet and tangy raspberry bubble tea.</p>
+        <div class="price-row">
+            <span class="price">700₸</span>
+             <button class="plus-btn"><a href="http://127.0.0.1:5500/index.html">+</a></button>
+        </div>
+      </div>
+      <div class="card">
+        <img src="18.png" alt="Mango ice cream" />
+        <h3>Mango ice cream</h3>
+        <p>Soft mango flavor with creamy ice cream.</p>
+        <div class="price-row">
+            <span class="price">700₸</span>
+             <button class="plus-btn"><a href="http://127.0.0.1:5500/index.html">+</a></button>
+        </div>
+      </div>
+    </div>
+
+
+    
+  </section>
+
+  <section class="category">
+    <h2>Sunday</h2>
+    <div class="cards">
+      <div class="card"><img src="1.png" alt=""><h3>Jelly Sunday</h3><p>Fresh raspberries, orange, mango ice cream.</p><div class="price-row">
+            <span class="price">700₸</span>
+             <button class="plus-btn"><a href="http://127.0.0.1:5500/index.html">+</a></button>
+        </div></div>
+      <div class="card"><img src="2.png" alt=""><h3>Grape lemon tea</h3><p>Refreshing grape and lemon flavor with ice.</p><div class="price-row">
+            <span class="price">700₸</span>
+             <button class="plus-btn"><a href="http://127.0.0.1:5500/index.html">+</a></button>
+        </div></div>
+      <div class="card"><img src="3.png" alt=""><h3>Fresh raspberries</h3><p>Sweet and tangy raspberry bubble tea.</p><div class="price-row">
+            <span class="price">700₸</span>
+             <button class="plus-btn"><a href="http://127.0.0.1:5500/index.html">+</a></button>
+        </div></div>
+      <div class="card"><img src="4.png" alt=""><h3>Mango ice cream</h3><p>Soft mango flavor with creamy ice cream.</p><div class="price-row">
+            <span class="price">700₸</span>
+             <button class="plus-btn"><a href="http://127.0.0.1:5500/index.html">+</a></button>
+        </div></div>
+    </div>
+
+    <div class="cards">
+  
+  </section>
+  <div class="cards">
+      <div class="card"><img src="5.png" alt=""><h3>Jelly Sunday</h3><p>Fresh raspberries, orange, mango ice cream.</p><div class="price-row">
+            <span class="price">700₸</span>
+             <button class="plus-btn"><a href="http://127.0.0.1:5500/index.html">+</a></button>
+        </div></div>
+      <div class="card"><img src="6.png" alt=""><h3>Grape lemon tea</h3><p>Refreshing grape and lemon flavor with ice.</p><div class="price-row">
+            <span class="price">700₸</span>
+             <button class="plus-btn"><a href="http://127.0.0.1:5500/index.html">+</a></button>
+        </div></div>
+      <div class="card"><img src="7.png" alt=""><h3>Fresh raspberries</h3><p>Sweet and tangy raspberry bubble tea.</p><div class="price-row">
+            <span class="price">700₸</span>
+             <button class="plus-btn"><a href="http://127.0.0.1:5500/index.html">+</a></button>
+        </div></div>
+      <div class="card"><img src="8.png" alt=""><h3>Mango ice cream</h3><p>Soft mango flavor with creamy ice cream.</p><div class="price-row">
+            <span class="price">700₸</span>
+            <button class="plus-btn"><a href="http://127.0.0.1:5500/index.html">+</a></button>
+        </div></div>
+    </div>
+
+  <section class="category">
+    <h2>Coffee</h2>
+    <div class="cards">
+      <div class="card"><img src="21.png" alt=""><h3>Jelly Sunday</h3><p>Fresh raspberries, orange, mango ice cream.</p><div class="price-row">
+            <span class="price">700₸</span>
+             <button class="plus-btn"><a href="http://127.0.0.1:5500/index.html">+</a></button>
+        </div></div>
+      <div class="card"><img src="22.png" alt=""><h3>Grape lemon tea</h3><p>Refreshing grape and lemon flavor with ice.</p><div class="price-row">
+            <span class="price">700₸</span>
+             <button class="plus-btn"><a href="http://127.0.0.1:5500/index.html">+</a></button>
+        </div></div>
+      <div class="card"><img src="23.png" alt=""><h3>Fresh raspberries</h3><p>Sweet and tangy raspberry bubble tea.</p><div class="price-row">
+            <span class="price">700₸</span>
+             <button class="plus-btn"><a href="http://127.0.0.1:5500/index.html">+</a></button>
+        </div></div>
+      <div class="card"><img src="24.png" alt=""><h3>Mango ice cream</h3><p>Soft mango flavor with creamy ice cream.</p><div class="price-row">
+            <span class="price">700₸</span>
+             <button class="plus-btn"><a href="http://127.0.0.1:5500/index.html">+</a></button>
+        </div></div>
+    </div>
+
+  </section>
+   <div class="cards">
+      <div class="card"><img src="25.png" alt=""><h3>Jelly Sunday</h3><p>Fresh raspberries, orange, mango ice cream.</p><div class="price-row">
+            <span class="price">700₸</span>
+             <button class="plus-btn"><a href="http://127.0.0.1:5500/index.html">+</a></button>
+        </div></div>
+      <div class="card"><img src="26.png" alt=""><h3>Grape lemon tea</h3><p>Refreshing grape and lemon flavor with ice.</p><div class="price-row">
+            <span class="price">700₸</span>
+             <button class="plus-btn"><a href="http://127.0.0.1:5500/index.html">+</a></button>
+        </div></div>
+      <div class="card"><img src="27.png" alt=""><h3>Fresh raspberries</h3><p>Sweet and tangy raspberry bubble tea.</p><div class="price-row">
+            <span class="price">700₸</span>
+             <button class="plus-btn"><a href="http://127.0.0.1:5500/index.html">+</a></button>
+        </div></div>
+      <div class="card"><img src="28.png" alt=""><h3>Mango ice cream</h3><p>Soft mango flavor with creamy ice cream.</p><div class="price-row">
+            <span class="price">700₸</span>
+             <button class="plus-btn"><a href="http://127.0.0.1:5500/index.html">+</a></button>
+        </div></div>
+    </div>
+<!--  -->
+
+</body>
+</html>
+
+</body>
+</html>
